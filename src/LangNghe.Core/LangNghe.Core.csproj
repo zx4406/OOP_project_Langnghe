@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>LangNghe.Core</RootNamespace>
+    <AssemblyName>LangNghe.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.IO" />
+  </ItemGroup>
+</Project>
