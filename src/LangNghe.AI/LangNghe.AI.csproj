@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>LangNghe.AI</RootNamespace>
+    <AssemblyName>LangNghe.AI</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LangNghe.Core\LangNghe.Core.csproj" />
+  </ItemGroup>
+
+</Project>
