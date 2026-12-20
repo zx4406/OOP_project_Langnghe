@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>LangNghe.Simulation</RootNamespace>
+    <AssemblyName>LangNghe.Simulation</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LangNghe.Core\LangNghe.Core.csproj" />
+    <ProjectReference Include="..\LangNghe.AI\LangNghe.AI.csproj" />
+    <ProjectReference Include="..\LangNghe.Infrastructure\LangNghe.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
