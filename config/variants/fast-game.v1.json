@@ -1,0 +1,97 @@
+{
+  "configName": "fast-game",
+  "configVersion": "1.0.0",
+  "victoryPointsToWin": 8,
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "hoiLangCountPerGame": 2,
+  "choPhienIntervalRounds": 3,
+  "choPhienMarketTradesPerPlayer": 2,
+  "choPhienMarketRatio": 2,
+  "choPhienFreeTradeSeconds": 90,
+  "defaultMarketRatio": 4,
+  "reducedMarketRatio": 3,
+  "goodsBuildValue": 2,
+  "goodsMarketValue": 3,
+  "goodsPerVictoryPoint": 3,
+  "maxGoodsVictoryPoints": 2,
+  "defaultHandDiscardLimit": 7,
+  "khoThocHandDiscardLimit": 9,
+  "missedTurnsToAbandon": 3,
+  "minLongestChainForHoiLang": 5,
+  "minTuanPhuForHoiLang": 3,
+  "minRiverEdges": 8,
+  "maxRiverEdges": 12,
+  "timers": {
+    "tradeSeconds": 45,
+    "buildSeconds": 60,
+    "discardSeconds": 20
+  },
+  "tileCounts": {
+    "DongLua": 4,
+    "RungTre": 4,
+    "LoGom": 3,
+    "VuonDau": 3,
+    "BenCa": 4,
+    "DongHoang": 1
+  },
+  "numberTokens": [
+    2, 3, 3, 4, 4, 5, 5, 6, 6, 8, 8, 9, 9, 10, 10, 11, 11, 12
+  ],
+  "bankRawSupply": {
+    "Lua": 19,
+    "Tre": 19,
+    "Gom": 19,
+    "To": 19,
+    "Ca": 19
+  },
+  "bankGoodsSupply": {
+    "LuaSilk": 12,
+    "GomMen": 12,
+    "Mam": 12
+  },
+  "huongUocDeckCounts": {
+    "TuanPhu": 6,
+    "GiupNhau": 3,
+    "DongKhoi": 3,
+    "KhuyenHoc": 2,
+    "MoDuong": 2,
+    "DapDeKhan": 2,
+    "ThuMua": 2,
+    "MuaVang": 2,
+    "BiaTienSi": 1,
+    "VanChi": 1,
+    "MieuTho": 1
+  },
+  "playerStock": {
+    "roads": 15,
+    "boats": 6,
+    "nhas": 5,
+    "dinhs": 4,
+    "xuongNghes": 3,
+    "dikes": 3
+  },
+  "costs": {
+    "road": { "Tre": 1, "Lua": 1 },
+    "boat": { "Tre": 1, "To": 1 },
+    "boatWithBenThuyen": { "Tre": 1 },
+    "nha": { "Tre": 1, "Lua": 1, "Ca": 1, "Gom": 1 },
+    "dinh": { "Lua": 2, "Gom": 3 },
+    "xuongNghe": { "Tre": 1, "To": 1, "Gom": 1 },
+    "xuongNgheThoCa": { "Tre": 1, "To": 1 },
+    "dike": { "Tre": 1, "Lua": 1 },
+    "huongUoc": { "Lua": 1, "Ca": 1, "To": 1 }
+  },
+  "diceProbabilities": {
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 5,
+    "8": 5,
+    "9": 4,
+    "10": 3,
+    "11": 2,
+    "12": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "projectFolders": [
+    "../../src/LangNghe.Server"
+  ],
+  "outputFolder": "../../client-web/src/types/generated",
+  "fileNameConverters": [
+    "PascalCaseToCamelCaseConverter"
+  ],
+  "propertyNameConverters": [
+    "PascalCaseToCamelCaseConverter"
+  ],
+  "enumStringInitializersConverters": [
+    "PascalCaseToCamelCaseConverter"
+  ],
+  "csNullableTranslation": "null",
+  "createIndexFile": true,
+  "singleQuotes": true,
+  "tabLength": 2,
+  "useImportType": true,
+  "exportTypesAsInterfacesByDefault": true,
+  "explicitPublicAccessor": false
+}
