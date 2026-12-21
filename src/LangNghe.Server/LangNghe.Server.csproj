@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>LangNghe.Server</RootNamespace>
+    <AssemblyName>LangNghe.Server</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LangNghe.Core\LangNghe.Core.csproj" />
+    <ProjectReference Include="..\LangNghe.AI\LangNghe.AI.csproj" />
+    <ProjectReference Include="..\LangNghe.Infrastructure\LangNghe.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
